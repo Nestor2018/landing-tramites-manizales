@@ -1,0 +1,43 @@
+.floatingButton {
+  position: fixed;
+  right: var(--space-4);
+  bottom: var(--space-4);
+  z-index: 50;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0.875rem 1.125rem;
+  border-radius: var(--radius-full);
+  background-color: var(--color-whatsapp);
+  color: #ffffff;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  box-shadow: var(--shadow-whatsapp);
+  transition:
+    background-color 0.15s ease,
+    transform 0.15s ease;
+
+  &:hover {
+    background-color: var(--color-whatsapp-hover);
+    transform: translateY(-2px);
+  }
+
+  &:active {
+    background-color: var(--color-whatsapp-active);
+    transform: translateY(0);
+  }
+
+  @media (min-width: 48rem) {
+    right: var(--space-6);
+    bottom: var(--space-6);
+    padding: 0.9375rem 1.375rem;
+  }
+}
+
+.label {
+  display: none;
+
+  @media (min-width: 30rem) {
+    display: inline;
+  }
+}

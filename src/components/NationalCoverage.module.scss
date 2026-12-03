@@ -1,0 +1,157 @@
+.section {
+  padding-block: var(--space-12);
+  background-color: var(--color-surface);
+
+  @media (min-width: 48rem) {
+    padding-block: var(--space-16);
+  }
+}
+
+.panel {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+  padding: var(--space-6);
+  border-radius: var(--radius-xl);
+  background: linear-gradient(155deg, var(--color-navy-950) 0%, var(--color-navy-900) 65%, var(--color-navy-800) 100%);
+  color: #ffffff;
+  box-shadow: var(--shadow-lg);
+
+  @media (min-width: 48rem) {
+    padding: var(--space-10);
+  }
+
+  @media (min-width: 60rem) {
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: center;
+    gap: var(--space-10);
+  }
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0.375rem 0.875rem;
+  border-radius: var(--radius-full);
+  background-color: rgba(37, 211, 102, 0.16);
+  color: var(--color-whatsapp-bright);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  margin-bottom: var(--space-4);
+}
+
+.heading {
+  font-size: clamp(1.5rem, 4vw, 2.125rem);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-4);
+}
+
+.description {
+  font-size: 0.96875rem;
+  line-height: 1.65;
+  color: #d7e3f3;
+  margin-bottom: var(--space-6);
+}
+
+.benefits {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+}
+
+.benefitItem {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  font-size: 0.9375rem;
+  color: #edf4fc;
+}
+
+.benefitIcon {
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+  color: var(--color-whatsapp-bright);
+}
+
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  width: 100%;
+  padding: 0.95rem 1.5rem;
+  border-radius: var(--radius-md);
+  background-color: var(--color-whatsapp);
+  color: #ffffff;
+  font-size: 0.96875rem;
+  font-weight: 700;
+  box-shadow: var(--shadow-whatsapp);
+  transition:
+    background-color 0.15s ease,
+    transform 0.15s ease;
+
+  &:hover {
+    background-color: var(--color-whatsapp-hover);
+    transform: translateY(-1px);
+  }
+
+  &:active {
+    background-color: var(--color-whatsapp-active);
+    transform: translateY(0);
+  }
+
+  @media (min-width: 34rem) {
+    width: auto;
+  }
+}
+
+.citiesBox {
+  padding: var(--space-6);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+.citiesTitle {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: var(--space-2);
+}
+
+.citiesSubtitle {
+  font-size: 0.875rem;
+  color: #c7d6ea;
+  margin-bottom: var(--space-5);
+}
+
+.cityList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-5);
+}
+
+.cityPill {
+  padding: 0.375rem 0.75rem;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background-color: rgba(255, 255, 255, 0.08);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #f1f5f9;
+}
+
+.dealerNote {
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  background-color: rgba(7, 21, 41, 0.55);
+  border-left: 3px solid var(--color-whatsapp-bright);
+  font-size: 0.84375rem;
+  line-height: 1.5;
+  color: #dbeafe;
+}

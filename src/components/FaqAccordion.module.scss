@@ -1,0 +1,141 @@
+.section {
+  padding-block: var(--space-12);
+  background-color: var(--color-surface);
+
+  @media (min-width: 48rem) {
+    padding-block: var(--space-16);
+  }
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+
+  @media (min-width: 60rem) {
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: start;
+    gap: var(--space-10);
+  }
+}
+
+.header {
+  @media (min-width: 60rem) {
+    position: sticky;
+    top: calc(var(--header-height) + var(--space-6));
+  }
+}
+
+.kicker {
+  display: inline-block;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-accent-text);
+  margin-bottom: var(--space-2);
+}
+
+.heading {
+  font-size: clamp(1.625rem, 4vw, 2.125rem);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--color-navy-900);
+  margin-bottom: var(--space-3);
+}
+
+.lead {
+  font-size: 0.96875rem;
+  color: var(--color-ink-secondary);
+  margin-bottom: var(--space-6);
+}
+
+.sideCta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  width: 100%;
+  padding: 0.85rem 1.25rem;
+  border-radius: var(--radius-md);
+  background-color: var(--color-whatsapp);
+  color: #ffffff;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  transition: background-color 0.15s ease;
+
+  &:hover {
+    background-color: var(--color-whatsapp-hover);
+  }
+
+  &:active {
+    background-color: var(--color-whatsapp-active);
+  }
+
+  @media (min-width: 34rem) {
+    width: auto;
+  }
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.item {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+
+  &[data-open='true'] {
+    border-color: var(--color-border-strong);
+    box-shadow: var(--shadow-sm);
+  }
+}
+
+.questionHeading {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  width: 100%;
+  padding: var(--space-5);
+  border: 0;
+  background: transparent;
+  text-align: left;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--color-navy-900);
+}
+
+.chevron {
+  flex-shrink: 0;
+  color: var(--color-ink-muted);
+  transition: transform 0.2s ease;
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+  color: var(--color-navy-900);
+}
+
+.panel {
+  padding: 0 var(--space-5) var(--space-5);
+}
+
+.answer {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--color-ink-secondary);
+}
