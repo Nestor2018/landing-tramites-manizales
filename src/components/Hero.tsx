@@ -26,6 +26,11 @@ export function Hero() {
             vehículo está matriculado en otra ciudad, también lo resolvemos por ti.
           </p>
 
+          <p className={styles.agentNote}>
+            Te atiende directamente{' '}
+            <strong className={styles.agentName}>{BUSINESS_CONFIG.agentName}</strong>
+          </p>
+
           <div className={styles.actions}>
             <a
               href={whatsappUrl}

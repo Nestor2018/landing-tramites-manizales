@@ -39,6 +39,8 @@ export interface FaqItem {
 export interface BusinessConfig {
   /** Replace with your commercial brand name or broker name before deploy */
   readonly businessName: string;
+  /** Human broker name shown in trust signals (personal, direct attention) */
+  readonly agentName: string;
   readonly tagline: string;
   /** Replace with the real 10-digit Colombian WhatsApp number prefixed by 57 */
   readonly whatsappPhone: string;
@@ -56,6 +58,7 @@ export interface BusinessConfig {
 
 export const BUSINESS_CONFIG: BusinessConfig = {
   businessName: 'Trámites de Tránsito Manizales',
+  agentName: 'Juan Antonio Gómez',
   tagline: 'Gestoría privada de tránsito · Manizales y toda Colombia',
   whatsappPhone: '573103913345',
   displayPhone: '+57 310 391 3345',
@@ -76,7 +79,7 @@ export const TRUST_HIGHLIGHTS: readonly TrustHighlight[] = [
   {
     id: 'local-presence',
     title: 'Atención presencial en Manizales',
-    description: 'Trato directo y cercano en Manizales y el Eje Cafetero para mayor tranquilidad.',
+    description: `${BUSINESS_CONFIG.agentName} te atiende personalmente en Manizales y el Eje Cafetero, con trato directo y cercano.`,
   },
   {
     id: 'nationwide-network',

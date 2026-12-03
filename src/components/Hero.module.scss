@@ -51,7 +51,19 @@
   line-height: 1.65;
   color: #d7e3f3;
   max-width: 42rem;
+  margin-bottom: var(--space-3);
+}
+
+.agentNote {
   margin-bottom: var(--space-8);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.agentName {
+  color: var(--color-whatsapp-bright);
+  font-weight: 700;
 }
 
 .actions {

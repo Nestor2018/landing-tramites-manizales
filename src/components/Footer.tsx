@@ -1,7 +1,14 @@
 import { BUSINESS_CONFIG, buildWhatsAppUrl } from '../config/business';
 import { trackWhatsAppClick } from '../utils/tracking';
 import styles from './Footer.module.scss';
-import { BrandCarIcon, ClockIcon, InfoIcon, MapPinIcon, WhatsAppIcon } from './Icons';
+import {
+  BrandCarIcon,
+  ClockIcon,
+  InfoIcon,
+  MapPinIcon,
+  ShieldCheckIcon,
+  WhatsAppIcon,
+} from './Icons';
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -34,6 +41,10 @@ export function Footer() {
               <li className={styles.detailItem}>
                 <ClockIcon size={18} className={styles.detailIcon} />
                 <span>{BUSINESS_CONFIG.businessHours}</span>
+              </li>
+              <li className={styles.detailItem}>
+                <ShieldCheckIcon size={18} className={styles.detailIcon} />
+                <span>Atención directa: {BUSINESS_CONFIG.agentName}</span>
               </li>
               <li className={styles.detailItem}>
                 <WhatsAppIcon size={18} className={styles.whatsappIcon} />
