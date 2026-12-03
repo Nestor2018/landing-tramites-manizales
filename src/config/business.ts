@@ -57,8 +57,8 @@ export interface BusinessConfig {
 export const BUSINESS_CONFIG: BusinessConfig = {
   businessName: 'Trámites de Tránsito Manizales',
   tagline: 'Gestoría privada de tránsito · Manizales y toda Colombia',
-  whatsappPhone: '573000000000',
-  displayPhone: '+57 300 000 0000',
+  whatsappPhone: '573103913345',
+  displayPhone: '+57 310 391 3345',
   cityBase: 'Manizales, Caldas, Colombia',
   businessHours: 'Lunes a Viernes 8:00 AM - 6:00 PM | Sábados 8:00 AM - 1:00 PM',
   gtmId: 'GTM-XXXXXXX',
