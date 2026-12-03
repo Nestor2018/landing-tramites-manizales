@@ -14,12 +14,12 @@ Caldas, Colombia.
   stating this is a private brokerage service, NOT the Secretaría de Movilidad
   (prevents Google Ads policy rejections).
 
-## Brand Placeholders (Replace before deploy)
-- Business Name: `[NOMBRE_COMERCIAL_O_TRAMITADOR]`
-- WhatsApp Phone: `57[NUMERO_10_DIGITOS]`
+## Brand Data
+- Business Name: `Trámites de Tránsito Manizales` (broker: Juan Antonio Gómez)
+- WhatsApp Phone: `573103913345` (+57 310 391 3345)
 - City / Base: `Manizales, Caldas, Colombia`
 - Business Hours: `Lunes a Viernes 8:00 AM - 6:00 PM | Sábados 8:00 AM - 1:00 PM`
-- Google Ads / GTM ID: `[GTM-XXXXXXX]`
+- Google Ads / GTM ID: pending (campaign not configured yet)
 
 ## Tech Stack & Standards
 - **Package Manager / Runtime:** Bun

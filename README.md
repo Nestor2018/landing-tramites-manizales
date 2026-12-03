@@ -2,15 +2,15 @@
 
 Landing page estática, mobile-first y optimizada para campañas de Google Ads (Red de Búsqueda), diseñada para convertir visitas en clics hacia WhatsApp con mensajes prellenados por servicio.
 
-## Antes de publicar (Reemplazar datos)
+## Datos de la página
 
-1. Abre `src/config/business.ts` y actualiza:
-   - `businessName`: nombre comercial o nombre del tramitador.
-   - `whatsappPhone`: número de WhatsApp de Colombia con prefijo `57` (ej. `573101234567`).
-   - `displayPhone`: formato legible para el pie de página (ej. `+57 310 123 4567`).
-   - `businessHours`: horario real de atención.
-   - `gtmId`: ID de Google Tag Manager o Google Ads.
-2. Abre `index.html` y reemplaza el nombre en `<title>` / JSON-LD `LocalBusiness` y agrega tu etiqueta real de Google Tag Manager o Google Ads (`AW-XXXXXXXXXX`).
+- Marca: Trámites de Tránsito Manizales · Atención directa: Juan Antonio Gómez
+- WhatsApp: `+57 310 391 3345` (`573103913345` en `src/config/business.ts`)
+- Horarios: Lunes a Viernes 8:00 AM - 6:00 PM | Sábados 8:00 AM - 1:00 PM
+
+Pendiente:
+
+- Google Ads / GTM: sin ID de campaña por ahora. Cuando lo tengas, agregá el snippet de GTM o gtag.js en `index.html` (hay un comentario guía en el `<head>`).
 
 ## Comandos
 
@@ -32,8 +32,7 @@ bun run format
 bun run build
 ```
 
-## Despliegue recomendado
+## Despliegue
 
-- **Cloudflare Pages** o **Vercel**
-- Comando de build: `bun run build`
-- Directorio de salida: `dist`
+- **GitHub Pages (activo)**: el workflow `.github/workflows/deploy.yml` despliega cada push a `main` en https://nestor2018.github.io/landing-tramites-manizales/
+- Alternativas: Cloudflare Pages o Vercel (build: `bun run build`, salida: `dist`)

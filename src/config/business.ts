@@ -48,8 +48,6 @@ export interface BusinessConfig {
   readonly displayPhone: string;
   readonly cityBase: string;
   readonly businessHours: string;
-  /** Replace with your production Google Tag Manager or Google Ads ID */
-  readonly gtmId: string;
   readonly defaultWhatsAppMessage: string;
   readonly nationalCoverageMessage: string;
   readonly dealershipMessage: string;
@@ -64,7 +62,6 @@ export const BUSINESS_CONFIG: BusinessConfig = {
   displayPhone: '+57 310 391 3345',
   cityBase: 'Manizales, Caldas, Colombia',
   businessHours: 'Lunes a Viernes 8:00 AM - 6:00 PM | Sábados 8:00 AM - 1:00 PM',
-  gtmId: 'GTM-XXXXXXX',
   defaultWhatsAppMessage:
     'Hola, necesito cotizar un trámite de tránsito. ¿Me pueden asesorar con requisitos y valor?',
   nationalCoverageMessage:
