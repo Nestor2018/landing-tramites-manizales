@@ -34,5 +34,5 @@ bun run build
 
 ## Despliegue
 
-- **GitHub Pages (activo)**: el workflow `.github/workflows/deploy.yml` despliega cada push a `main` en https://nestor2018.github.io/landing-tramites-manizales/
-- Alternativas: Cloudflare Pages o Vercel (build: `bun run build`, salida: `dist`)
+- **Cloudflare Workers (activo)**: Workers Builds compila cada push a `main` (`bun run build` + `npx wrangler deploy`, configuración en `wrangler.jsonc`) y publica en https://landing-tramites-manizales.neybluenefa.workers.dev
+- El dominio propio (Namecheap) se conecta al Worker cuando esté comprado.

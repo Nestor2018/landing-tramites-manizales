@@ -15,7 +15,5 @@ export default defineConfig({
   output: {
     minify: true,
     cleanDistPath: true,
-    // GitHub Pages project site: assets are served under /<repo-name>/
-    assetPrefix: '/landing-tramites-manizales/',
   },
 });

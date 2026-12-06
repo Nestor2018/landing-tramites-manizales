@@ -3,3 +3,4 @@ dist
 .rsbuild
 .DS_Store
 *.local
+.atl/
