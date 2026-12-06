@@ -34,5 +34,6 @@ bun run build
 
 ## Despliegue
 
-- **Cloudflare Workers (activo)**: Workers Builds compila cada push a `main` (`bun run build` + `npx wrangler deploy`, configuración en `wrangler.jsonc`) y publica en https://landing-tramites-manizales.neybluenefa.workers.dev
-- El dominio propio (Namecheap) se conecta al Worker cuando esté comprado.
+- **Cloudflare Workers (activo)**: Workers Builds compila cada push a `main` (`bun run build` + `npx wrangler deploy`, configuración en `wrangler.jsonc`)
+- **Dominio:** https://traspasosymatriculas.com (registrado en Namecheap, DNS en Cloudflare; `www` redirige al dominio raíz con 301 y todo el tráfico usa HTTPS)
+- Fallback: https://landing-tramites-manizales.neybluenefa.workers.dev
