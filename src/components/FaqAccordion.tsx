@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { BUSINESS_CONFIG, FAQ_ITEMS, buildWhatsAppUrl } from '../config/business';
-import { trackWhatsAppClick } from '../utils/tracking';
+import { trackFaqOpen, trackWhatsAppClick } from '../utils/tracking';
 import styles from './FaqAccordion.module.scss';
 import { ChevronDownIcon, WhatsAppIcon } from './Icons';
 
@@ -8,8 +8,12 @@ export function FaqAccordion() {
   const [openId, setOpenId] = useState<string | null>(FAQ_ITEMS[0]?.id ?? null);
   const whatsappUrl = buildWhatsAppUrl(BUSINESS_CONFIG.defaultWhatsAppMessage);
 
-  function handleToggle(itemId: string): void {
-    setOpenId((current) => (current === itemId ? null : itemId));
+  function handleToggle(itemId: string, question: string): void {
+    const isOpening = openId !== itemId;
+    if (isOpening) {
+      trackFaqOpen(itemId, question);
+    }
+    setOpenId(isOpening ? itemId : null);
   }
 
   return (
@@ -50,7 +54,7 @@ export function FaqAccordion() {
                     className={styles.trigger}
                     aria-expanded={isOpen}
                     aria-controls={panelId}
-                    onClick={() => handleToggle(item.id)}
+                    onClick={() => handleToggle(item.id, item.question)}
                   >
                     <span>{item.question}</span>
                     <ChevronDownIcon

@@ -8,9 +8,10 @@ Landing page estática, mobile-first y optimizada para campañas de Google Ads (
 - WhatsApp: `+57 310 391 3345` (`573103913345` en `src/config/business.ts`)
 - Horarios: Lunes a Viernes 8:00 AM - 6:00 PM | Sábados 8:00 AM - 1:00 PM
 
-Pendiente:
+## Analítica y seguimiento
 
-- Google Ads / GTM: sin ID de campaña por ahora. Cuando lo tengas, agregá el snippet de GTM o gtag.js en `index.html` (hay un comentario guía en el `<head>`).
+- **Google Analytics 4 (activo):** Propiedad `Trámites de Tránsito (traspasosymatriculas.com)` (ID de medición `G-M4N2QV8882` configurado en `index.html`). Registra tiempo real, vistas por sección (`section_view`), profundidad de scroll (`scroll_depth`), apertura de preguntas frecuentes (`faq_open`), clics de navegación (`nav_click`), tiempo activo (`engaged_time`) y conversiones a WhatsApp (`whatsapp_click`, evento clave).
+- **Google Ads:** Pendiente agregar la línea `gtag('config', 'AW-XXXXXXXXXX')` en `index.html` al finalizar la creación de la subcuenta dedicada en Google Ads.
 
 ## Comandos
 

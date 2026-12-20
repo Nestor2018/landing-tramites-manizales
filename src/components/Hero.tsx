@@ -1,5 +1,5 @@
 import { BUSINESS_CONFIG, TRUST_HIGHLIGHTS, buildWhatsAppUrl } from '../config/business';
-import { trackWhatsAppClick } from '../utils/tracking';
+import { trackNavigationClick, trackWhatsAppClick } from '../utils/tracking';
 import styles from './Hero.module.scss';
 import { ShieldCheckIcon, WhatsAppIcon } from './Icons';
 
@@ -43,7 +43,11 @@ export function Hero() {
               <span>Cotizar mi trámite por WhatsApp</span>
             </a>
 
-            <a href="#servicios" className={styles.secondaryCta}>
+            <a
+              href="#servicios"
+              className={styles.secondaryCta}
+              onClick={() => trackNavigationClick('servicios', 'hero')}
+            >
               Ver servicios y trámites
             </a>
           </div>

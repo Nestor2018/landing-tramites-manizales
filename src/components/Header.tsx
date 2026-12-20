@@ -1,5 +1,5 @@
 import { BUSINESS_CONFIG, buildWhatsAppUrl } from '../config/business';
-import { trackWhatsAppClick } from '../utils/tracking';
+import { trackNavigationClick, trackWhatsAppClick } from '../utils/tracking';
 import styles from './Header.module.scss';
 import { BrandCarIcon, WhatsAppIcon } from './Icons';
 
@@ -20,16 +20,32 @@ export function Header() {
         </a>
 
         <nav className={styles.nav} aria-label="Navegación principal">
-          <a href="#servicios" className={styles.navLink}>
+          <a
+            href="#servicios"
+            className={styles.navLink}
+            onClick={() => trackNavigationClick('servicios', 'header')}
+          >
             Servicios
           </a>
-          <a href="#cobertura" className={styles.navLink}>
+          <a
+            href="#cobertura"
+            className={styles.navLink}
+            onClick={() => trackNavigationClick('cobertura', 'header')}
+          >
             Otras ciudades
           </a>
-          <a href="#como-funciona" className={styles.navLink}>
+          <a
+            href="#como-funciona"
+            className={styles.navLink}
+            onClick={() => trackNavigationClick('como-funciona', 'header')}
+          >
             Cómo funciona
           </a>
-          <a href="#preguntas" className={styles.navLink}>
+          <a
+            href="#preguntas"
+            className={styles.navLink}
+            onClick={() => trackNavigationClick('preguntas', 'header')}
+          >
             Preguntas
           </a>
         </nav>

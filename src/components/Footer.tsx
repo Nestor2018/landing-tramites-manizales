@@ -1,5 +1,5 @@
 import { BUSINESS_CONFIG, buildWhatsAppUrl } from '../config/business';
-import { trackWhatsAppClick } from '../utils/tracking';
+import { trackNavigationClick, trackWhatsAppClick } from '../utils/tracking';
 import styles from './Footer.module.scss';
 import {
   BrandCarIcon,
@@ -15,7 +15,7 @@ export function Footer() {
   const whatsappUrl = buildWhatsAppUrl(BUSINESS_CONFIG.defaultWhatsAppMessage);
 
   return (
-    <footer className={styles.footer}>
+    <footer className={styles.footer} data-track-section="footer">
       <div className="container">
         <div className={styles.topGrid}>
           <div className={styles.brandColumn}>
@@ -65,22 +65,38 @@ export function Footer() {
             <h2 className={styles.columnTitle}>Accesos rápidos</h2>
             <ul className={styles.navList}>
               <li>
-                <a href="#servicios" className={styles.footerLink}>
+                <a
+                  href="#servicios"
+                  className={styles.footerLink}
+                  onClick={() => trackNavigationClick('servicios', 'footer')}
+                >
                   Servicios de tránsito
                 </a>
               </li>
               <li>
-                <a href="#cobertura" className={styles.footerLink}>
+                <a
+                  href="#cobertura"
+                  className={styles.footerLink}
+                  onClick={() => trackNavigationClick('cobertura', 'footer')}
+                >
                   Trámites en otras ciudades
                 </a>
               </li>
               <li>
-                <a href="#como-funciona" className={styles.footerLink}>
+                <a
+                  href="#como-funciona"
+                  className={styles.footerLink}
+                  onClick={() => trackNavigationClick('como-funciona', 'footer')}
+                >
                   Cómo funciona
                 </a>
               </li>
               <li>
-                <a href="#preguntas" className={styles.footerLink}>
+                <a
+                  href="#preguntas"
+                  className={styles.footerLink}
+                  onClick={() => trackNavigationClick('preguntas', 'footer')}
+                >
                   Preguntas frecuentes
                 </a>
               </li>

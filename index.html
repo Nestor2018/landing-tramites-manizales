@@ -10,10 +10,12 @@
     />
     <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#0B1F3A" />
+    <link rel="canonical" href="https://traspasosymatriculas.com/" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_CO" />
+    <meta property="og:url" content="https://traspasosymatriculas.com/" />
     <meta
       property="og:title"
       content="Trámites de Tránsito en Manizales y Toda Colombia | Sin Filas ni Viajes"
@@ -38,17 +40,18 @@
       rel="stylesheet"
     />
 
-    <!--
-      Google Ads / Google Tag Manager: not configured yet (campaign pending).
-      When you get the ID, add the GTM container script or the gtag.js
-      snippet (GTM-XXXXXXX or AW-XXXXXXXXXX) here. The dataLayer scaffold
-      below is already in place, so events will flow as soon as it loads.
-    -->
+    <!-- Google tag (gtag.js) — GA4 Property: Trámites de Tránsito (traspasosymatriculas.com) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M4N2QV8882"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      window.gtag = function gtag() {
+      function gtag() {
         window.dataLayer.push(arguments);
-      };
+      }
+      window.gtag = gtag;
+      gtag('js', new Date());
+      gtag('config', 'G-M4N2QV8882');
+      // Google Ads conversion tag (add once the dedicated Google Ads sub-account is created):
+      // gtag('config', 'AW-XXXXXXXXXX');
     </script>
 
     <!-- LocalBusiness Structured Data (JSON-LD) -->
@@ -57,6 +60,8 @@
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
         "name": "Trámites de Tránsito Manizales",
+        "url": "https://traspasosymatriculas.com",
+        "telephone": "+573103913345",
         "description": "Servicio privado de gestoría en trámites de tránsito en Manizales, Caldas y a nivel nacional: traspasos de vehículos, matrículas iniciales, levantamiento de prenda, traslados de cuenta y toma de improntas.",
         "areaServed": [
           { "@type": "City", "name": "Manizales" },
