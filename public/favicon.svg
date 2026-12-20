@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512">
+  <rect width="64" height="64" rx="14" fill="#0B1F3A"/>
+  <rect x="6" y="15" width="52" height="34" rx="6" fill="#F5C400" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="10" y="19" width="44" height="26" rx="3" fill="none" stroke="#0B1F3A" stroke-width="2"/>
+  <text x="32" y="35.6" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="900" font-size="10.8" letter-spacing="0.2" fill="#0B1F3A">TM·CO</text>
+  <circle cx="51" cy="49" r="9.5" fill="#169C46" stroke="#0B1F3A" stroke-width="2.2"/>
+  <path d="M46.8 49.2l2.8 2.8 5.4-5.4" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
