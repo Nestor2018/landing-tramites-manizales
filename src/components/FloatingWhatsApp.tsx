@@ -12,7 +12,7 @@ export function FloatingWhatsApp() {
       target="_blank"
       rel="noopener noreferrer"
       className={styles.floatingButton}
-      aria-label="Cotizar trámite de tránsito por WhatsApp"
+      aria-label="Cotizar traspaso o gestión vehicular por WhatsApp"
       onClick={() => trackWhatsAppClick('floating_whatsapp_cta', 'floating_button')}
     >
       <WhatsAppIcon size={24} />

@@ -8,11 +8,11 @@ export function ServicesGrid() {
     <section id="servicios" className={styles.section}>
       <div className="container">
         <header className={styles.sectionHeader}>
-          <span className={styles.kicker}>Servicios de gestoría</span>
-          <h2 className={styles.heading}>¿Qué trámite de tránsito necesitas resolver hoy?</h2>
+          <span className={styles.kicker}>Servicios de gestoría privada</span>
+          <h2 className={styles.heading}>¿Qué gestión vehicular necesitas resolver hoy?</h2>
           <p className={styles.lead}>
-            Selecciona tu trámite y escríbenos directamente por WhatsApp. Te indicamos requisitos
-            exactos, tiempo estimado y cotización clara sin compromiso.
+            Selecciona el servicio y escríbenos por WhatsApp. Te calculamos el valor exacto según tu
+            ciudad y vehículo, con requisitos claros y sin compromiso.
           </p>
         </header>
 

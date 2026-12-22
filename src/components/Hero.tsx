@@ -16,14 +16,14 @@ export function Hero() {
           </p>
 
           <h1 className={styles.title}>
-            Trámites de tránsito en Manizales y toda Colombia,{' '}
+            Traspasos y gestoría vehicular en toda Colombia,{' '}
             <span className={styles.highlight}>sin filas ni viajes</span>
           </h1>
 
           <p className={styles.subtitle}>
-            Hacemos traspasos, matrículas iniciales, levantamiento de prenda y traslados de cuenta
-            con gestión segura, tarifas claras y seguimiento paso a paso por WhatsApp. Si tu
-            vehículo está matriculado en otra ciudad, también lo resolvemos por ti.
+            ¿Compraste o vendiste carro o moto, o necesitas un levantamiento de prenda? Te cotizamos
+            el valor exacto en minutos y coordinamos todo el proceso por ti con tarifas claras y
+            seguimiento paso a paso por WhatsApp en cualquier ciudad del país.
           </p>
 
           <p className={styles.agentNote}>
@@ -40,7 +40,7 @@ export function Hero() {
               onClick={() => trackWhatsAppClick('hero_primary_cta', 'hero')}
             >
               <WhatsAppIcon size={22} />
-              <span>Cotizar mi trámite por WhatsApp</span>
+              <span>Cotizar valor de mi traspaso por WhatsApp</span>
             </a>
 
             <a
@@ -48,12 +48,12 @@ export function Hero() {
               className={styles.secondaryCta}
               onClick={() => trackNavigationClick('servicios', 'hero')}
             >
-              Ver servicios y trámites
+              Ver todos los servicios
             </a>
           </div>
 
           <p className={styles.responseNote}>
-            Respuesta directa · Validamos requisitos en RUNT antes de iniciar
+            Respuesta rápida en minutos · Cotización transparente sin compromiso
           </p>
         </div>
 

@@ -26,8 +26,8 @@ export function Footer() {
               <span className={styles.brandName}>{BUSINESS_CONFIG.businessName}</span>
             </div>
             <p className={styles.brandSummary}>
-              Gestoría privada especializada en traspasos, matrículas, levantamiento de prenda y
-              trámites de tránsito en Manizales y a nivel nacional.
+              Gestoría privada especializada en traspasos de carros y motos, levantamiento de prenda
+              y acompañamiento documental vehicular en toda Colombia.
             </p>
           </div>
 
@@ -70,7 +70,7 @@ export function Footer() {
                   className={styles.footerLink}
                   onClick={() => trackNavigationClick('servicios', 'footer')}
                 >
-                  Servicios de tránsito
+                  Servicios vehiculares
                 </a>
               </li>
               <li>

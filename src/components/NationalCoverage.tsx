@@ -5,8 +5,8 @@ import styles from './NationalCoverage.module.scss';
 
 const REMOTE_BENEFITS: readonly string[] = [
   'Sin tiquetes, peajes ni permisos en el trabajo para desplazarte a otra ciudad.',
-  'Red de gestores aliados verificados directamente en cada organismo de tránsito.',
-  'Recibes fotos de radicación y actualizaciones constantes por WhatsApp.',
+  'Red de gestores aliados verificados en las principales ciudades de Colombia.',
+  'Recibes soportes y actualizaciones constantes por WhatsApp en cada paso.',
 ];
 
 export function NationalCoverage() {
@@ -23,13 +23,13 @@ export function NationalCoverage() {
             </span>
 
             <h2 className={styles.heading}>
-              ¿Tu vehículo está matriculado en Bogotá, Medellín, Cali o Pereira?
+              ¿Tu carro o moto está en Bogotá, Medellín, Cali, Barranquilla u otra ciudad?
             </h2>
 
             <p className={styles.description}>
-              No necesitas viajar ni perder días completos en filas. Desde Manizales coordinamos la
-              documentación y gestionamos tu traspaso, levantamiento de prenda o traslado de cuenta
-              directamente a través de nuestros contactos en tránsito a nivel nacional.
+              No necesitas viajar ni perder días completos en filas. Coordinamos contigo la
+              documentación y adelantamos tu traspaso, levantamiento de prenda o traslado entre
+              ciudades a través de nuestra red de gestores aliados en toda Colombia.
             </p>
 
             <ul className={styles.benefits}>

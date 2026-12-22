@@ -15,7 +15,7 @@ export function Header() {
           </span>
           <span className={styles.brandText}>
             <span className={styles.brandName}>{BUSINESS_CONFIG.businessName}</span>
-            <span className={styles.brandSub}>Manizales · Cobertura nacional</span>
+            <span className={styles.brandSub}>Cobertura nacional · Atención directa</span>
           </span>
         </a>
 

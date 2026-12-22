@@ -23,8 +23,8 @@ export function FaqAccordion() {
           <span className={styles.kicker}>Preguntas frecuentes</span>
           <h2 className={styles.heading}>Resolvemos tus dudas antes de iniciar</h2>
           <p className={styles.lead}>
-            Si tu caso tiene alguna particularidad (herencia, prenda antigua, comparendos o vehículo
-            matriculado en otra ciudad), consúltanos sin compromiso.
+            Si tu caso tiene alguna particularidad (herencia, prenda antigua, multas pendientes o
+            vehículo registrado en otra ciudad), consúltanos sin compromiso.
           </p>
 
           <a
